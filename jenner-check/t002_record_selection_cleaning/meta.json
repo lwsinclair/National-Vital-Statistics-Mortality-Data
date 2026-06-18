@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_record_selection_cleaning",
+  "source_file": "Drug-and-Substance/Drug-Mentions-With-Involvement/Programs/RECORD SELECTION - MINION.sas",
+  "source_blob_sha": "34a47d37b5cea4f5ee8e75f02a6058d3b75dfcb9",
+  "source_commit": "782b80aa96dd3ecd5ce1ae667588838c13c07de0",
+  "tier": "mock_data",
+  "notes": "Section 4 literal-text cleaning DATA step: catx(\" | \") chain of death-certificate description lines, upcase, then ~45 tranwrd punctuation/digit substitutions and whitespace collapse. Sample selected_records DATALINES substitutes for the CSP-resident temp library; cleaning loop is verbatim from the repo."
+}

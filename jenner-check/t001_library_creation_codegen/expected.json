@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-06-18T03:44:16.929639Z",
+  "_captured_run_id": "r_019ed8d40b907a3085e67d635b0ed10f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Fileref LIBRARY assigned to ./LIBRARIES.sas.",
+    "NOTE: Read 8 rows from ./LIBRARIES.sas.",
+    "NOTE: Wrote generated_libraries (8 rows, 2 columns).",
+    "NOTE: PROC PRINT completed: 8 observations printed, 1 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

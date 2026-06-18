@@ -1,0 +1,7 @@
+
+uniq_id                                 cleaned_chain   cleaned_DESCR_LIN5     cleaned_INJ_DESCR
+-------  --------------------------------------------  -------------------  --------------------
+      1  ACUTE FENTANYL TOXICITY HEROIN USE DISORDER   MIXED DRUG TOXICITY  FOUND HOME NO TRAUMA
+      2  COCAINE ALCOHOL MG DL HYPERTENSION MAIN ST    OXYCODONE ETHANOL    SELF ADMIN OVERDOSE
+      3  METHAMPHETAMINE AGITATED STATE                                     FENTANYL HEROIN
+

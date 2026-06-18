@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_library_creation_codegen",
+  "source_file": "Drug-and-Substance/Drug-Mentions-With-Involvement/Programs/LIBRARY CREATION - MASTER.sas",
+  "source_blob_sha": "7b3e150fa6f2f499f760a35bd7d23536afcfc811",
+  "source_commit": "782b80aa96dd3ecd5ce1ae667588838c13c07de0",
+  "tier": "macro_caller",
+  "notes": "Drives the repo's %library_creation macro (DATA _NULL_ codegen of a LIBRARIES.sas program via PUT + %sysfunc(compress())). Caller supplies sample relative folder paths; generated file is read back and printed to confirm. Macro logic verbatim from the repo."
+}

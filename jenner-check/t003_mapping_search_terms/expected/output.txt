@@ -1,0 +1,10 @@
+
+uniq_id  search_term  term_position_beg  term_position_end
+-------  -----------  -----------------  -----------------
+      1  FENTANYL                     7                 14
+      1  HEROIN                      25                 30
+      2  COCAINE                      1                  7
+      2  OXYCODONE                   17                 25
+      3  FENTANYLS                    1                  9
+      3  HEROIN                      11                 16
+

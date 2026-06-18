@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-06-18T03:52:22.946664+00:00",
+  "_captured_run_id": "r_019ed8db81a57f129c4f5462459af244",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Macro variable COUNT_SEARCH_TERM = 4",
+    "NOTE: Read 3 rows from cleaned_records.",
+    "NOTE: Wrote mentions (6 rows, 6 columns).",
+    "NOTE: PROC PRINT completed: 6 observations printed, 4 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

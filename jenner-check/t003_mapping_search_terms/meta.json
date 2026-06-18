@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_mapping_search_terms",
+  "source_file": "Drug-and-Substance/Drug-Mentions-With-Involvement/Programs/MAPPING SEARCH TERMS - MINION.sas",
+  "source_blob_sha": "16ff696117819c88f86db219bd72aea57cc830b3",
+  "source_commit": "782b80aa96dd3ecd5ce1ae667588838c13c07de0",
+  "tier": "mock_data",
+  "notes": "Sections 2-3 term-mapping core: PROC SQL 'into :' loads the search-term array, then a DATA step scans each cleaned literal field position-by-position for each term with word-boundary and plural-'S' handling, emitting one row per mention with begin/end positions. Sample search-term and cleaned-record datasets substitute for the CSP libraries; the unused per-term countw array load (one dead SELECT) is omitted; the scanning algorithm is verbatim from the repo. One text field (cleaned_CHAIN) shown for clarity."
+}

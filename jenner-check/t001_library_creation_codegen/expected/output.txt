@@ -1,0 +1,12 @@
+
+                             line
+---------------------------------
+options dlcreatedir;
+libname raw        './raw/';
+libname input      './input/';
+libname data       './data/';
+libname results    './results/';
+libname temp       './temp/';
+libname log        './log/';
+libname autoexec   './autoexec/';
+
